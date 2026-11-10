@@ -1,0 +1,18 @@
+[theme]
+# Kennesaw State: black and gold
+primaryColor = "#E0A300"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F1E6"
+textColor = "#1A1A1A"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#1A1A1A"
+secondaryBackgroundColor = "#2B2B2B"
+textColor = "#FDBB30"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
